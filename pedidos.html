@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NizaRolex - Meus Pedidos</title>
+    <link rel="stylesheet" href="pedidos.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">Niza<span>Rolex</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="quemsomos.html">Quem Somos</a></li>
+                    <li><a href="produto.html">Produtos</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li><a href="pedidos.html" class="active">Pedidos</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <a href="#"><i class="fas fa-search"></i></a>
+                <a href="register.html"><i class="fas fa-user"></i></a>
+                <a href="#"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Orders Hero Section -->
+    <section class="orders-hero">
+        <div class="hero-content">
+            <h1>Meus Pedidos</h1>
+            <p>Acompanhe o status de todos os seus pedidos e histórico de compras</p>
+        </div>
+    </section>
+
+    <!-- Orders Section -->
+    <section class="orders-section">
+        <div class="orders-container">
+            <div class="section-header">
+                <h2 class="section-title">Histórico de Pedidos</h2>
+                <div class="search-orders">
+                    <input type="text" placeholder="Buscar pedidos...">
+                </div>
+            </div>
+
+            <!-- Order 1 -->
+            <div class="order-card">
+                <div class="order-header">
+                    <span class="order-number">Pedido #NRX-2023-00125</span>
+                    <span class="order-date"><i class="fas fa-calendar-alt"></i> 15/06/2023</span>
+                    <span class="order-total"><i class="fas fa-dollar-sign"></i> R$ 85.000,00</span>
+                    <span class="order-status status-delivered"><i class="fas fa-check-circle"></i> Entregue</span>
+                </div>
+
+                <div class="order-details">
+                    <div class="order-products">
+                        <div class="product-item">
+                            <img src="02.webp" alt="Rolex Submariner em aço inoxidável com mostrador preto" class="product-image">
+                            <div class="product-info">
+                                <h3 class="product-name">Rolex Submariner</h3>
+                                <span class="product-sku">REF: 124060-0001</span>
+                                <span class="product-price">R$ 85.000,00</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="order-summary">
+                        <div class="summary-row">
+                            <span class="summary-label">Subtotal:</span>
+                            <span class="summary-value">R$ 85.000,00</span>
+                        </div>
+                        <div class="summary-row">
+                            <span class="summary-label">Frete:</span>
+                            <span class="summary-value">Grátis</span>
+                        </div>
+                        <div class="summary-row">
+                            <span class="summary-label">Descontos:</span>
+                            <span class="summary-value">- R$ 0,00</span>
+                        </div>
+                        <div class="summary-row summary-total">
+                            <span>Total:</span>
+                            <span>R$ 85.000,00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="order-actions">
+                    <button class="btn btn-primary">Comprar Novamente</button>
+                    <button class="btn btn-outline">Ajuda com esse pedido</button>
+                    <button class="btn btn-outline">Ver detalhes</button>
+                </div>
+            </div>
+
+            <!-- Order 2 -->
+            <div class="order-card">
+                <div class="order-header">
+                    <span class="order-number">Pedido #NRX-2023-00104</span>
+                    <span class="order-date"><i class="fas fa-calendar-alt"></i> 02/05/2023</span>
+                    <span class="order-total"><i class="fas fa-dollar-sign"></i> R$ 125.000,00</span>
+                    <span class="order-status status-shipped"><i class="fas fa-shipping-fast"></i> Enviado</span>
+                </div>
+
+                <div class="order-details">
+                    <div class="order-products">
+                        <div class="product-item">
+                            <img src="01.jpg" alt="Rolex Daytona em ouro amarelo 18k com mostrador preto" class="product-image">
+                            <div class="product-info">
+                                <h3 class="product-name">Rolex Daytona Ouro</h3>
+                                <span class="product-sku">REF: 116508-0004</span>
+                                <span class="product-price">R$ 125.000,00</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="order-summary">
+                        <div class="summary-row">
+                            <span class="summary-label">Subtotal:</span>
+                            <span class="summary-value">R$ 125.000,00</span>
+                        </div>
+                        <div class="summary-row">
+                            <span class="summary-label">Frete:</span>
+                            <span class="summary-value">R$ 150,00</span>
+                        </div>
+                        <div class="summary-row">
+                            <span class="summary-label">Descontos:</span>
+                            <span class="summary-value">- R$ 0,00</span>
+                        </div>
+                        <div class="summary-row summary-total">
+                            <span>Total:</span>
+                            <span>R$ 125.150,00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="order-actions">
+                    <button class="btn btn-primary">Comprar Novamente</button>
+                    <button class="btn btn-outline">Rastrear Pedido</button>
+                    <button class="btn btn-outline">Ver detalhes</button>
+                </div>
+            </div>
+
+            <!-- Order 3 -->
+            <div class="order-card">
+                <div class="order-header">
+                    <span class="order-number">Pedido #NRX-2023-00087</span>
+                    <span class="order-date"><i class="fas fa-calendar-alt"></i> 18/03/2023</span>
+                    <span class="order-total"><i class="fas fa-dollar-sign"></i> R$ 275.000,00</span>
+                    <span class="order-status status-cancelled"><i class="fas fa-times-circle"></i> Cancelado</span>
+                </div>
+
+                <div class="order-details">
+                    <div class="order-products">
+                        <div class="product-item">
+                            <img src="produto04.avif" alt="Patek Philippe Nautilus em aço com mostrador azul" class="product-image">
+                            <div class="product-info">
+                                <h3 class="product-name">Patek Philippe Nautilus</h3>
+                                <span class="product-sku">REF: 5711/1A-010</span>
+                                <span class="product-price">R$ 275.000,00</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="order-summary">
+                        <div class="summary-row">
+                            <span class="summary-label">Subtotal:</span>
+                            <span class="summary-value">R$ 275.000,00</span>
+                        </div>
+                        <div class="summary-row">
+                            <span class="summary-label">Frete:</span>
+                            <span class="summary-value">Grátis</span>
+                        </div>
+                        <div class="summary-row">
+                            <span class="summary-label">Descontos:</span>
+                            <span class="summary-value">- R$ 0,00</span>
+                        </div>
+                        <div class="summary-row summary-total">
+                            <span>Total:</span>
+                            <span>R$ 275.000,00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="order-actions">
+                    <button class="btn btn-primary">Comprar Novamente</button>
+                    <button class="btn btn-outline">Ver detalhes</button>
+                </div>
+            </div>
+
+            <!-- Pagination -->
+            <div style="display: flex; justify-content: center; margin-top: 2rem;">
+                <button style="background-color: #b8860b; color: white; border: none; padding: 0.5rem 1rem; margin: 0 0.3rem; border-radius: 4px;">1</button>
+                <button style="background-color: white; border: 1px solid #ddd; padding: 0.5rem 1rem; margin: 0 0.3rem; border-radius: 4px;">2</button>
+                <button style="background-color: white; border: 1px solid #ddd; padding: 0.5rem 1rem; margin: 0 0.3rem; border-radius: 4px;">3</button>
+                <button style="background-color: white; border: 1px solid #ddd; padding: 0.5rem 1rem; margin: 0 0.3rem; border-radius: 4px;">Próximo</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Sobre Nós</h3>
+                <p>A NizaRolex é especializada em relógios de luxo e colecionáveis, oferecendo peças autênticas com garantia de procedência.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Links Úteis</h3>
+                <ul>
+                    <li><a href="#">Política de Privacidade</a></li>
+                    <li><a href="#">Termos de Serviço</a></li>
+                    <li><a href="#">Garantia</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contato</h3>
+                <p>Email: contato@nizarolex.com.br</p>
+                <p>Telefone: (31) 9855-7503</p>
+                <p>Endereço: Av. Afonso Pena, 100 - Belo Horizonte/MG</p>
+            </div>
+            <div class="footer-section">
+                <h3>Newsletter</h3>
+                <p>Assine para receber novidades e ofertas exclusivas.</p>
+                <input type="email" placeholder="Seu email" style="width: 100%; padding: 0.5rem; margin-bottom: 0.5rem;">
+                <button style="background-color: #b8860b; color: white; border: none; padding: 0.8rem; width: 100%; border-radius: 4px;">Assinar</button>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 NizaRolex. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
